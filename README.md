@@ -261,7 +261,7 @@ Saving the schedule re-registers the cron event right away. Disabling it clears 
 ### Custom tables
 
 - **`{prefix}spia_import_jobs`**: one row per job. It holds the type, status, broadcaster, import options, date range, counters, pagination cursor, current sermon, last error and timestamps.
-- **`{prefix}spia_import_job_items`**: one row per sermon in a job. It holds the sermon ID, title, preach date, status, the WordPress post ID, the error message and the processed time.
+- **`{prefix}spia_import_items`**: one row per sermon in a job. It holds the sermon ID, title, preach date, status, the WordPress post ID, the error message and the processed time.
 
 ### Post meta on `ctc_sermon` posts
 
