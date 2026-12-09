@@ -1,0 +1,21 @@
+.spia-empty {
+  text-align: center;
+  padding: 44px 24px;
+  border: 1px dashed var(--spia-border-strong);
+  border-radius: var(--spia-radius-lg);
+  background: var(--spia-surface-muted);
+}
+
+.spia-empty-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--spia-text-heading);
+  margin: 0 0 6px;
+}
+
+.spia-empty-desc {
+  font-size: 13.5px;
+  color: var(--spia-text-muted);
+  max-width: 480px;
+  margin: 0 auto 18px;
+}

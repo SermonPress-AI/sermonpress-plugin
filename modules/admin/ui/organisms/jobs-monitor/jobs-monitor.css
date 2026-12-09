@@ -1,0 +1,62 @@
+.spia-jobs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.spia-job-card {
+  border: 1px solid var(--spia-border);
+  border-radius: var(--spia-radius-md);
+  padding: 18px;
+  background: var(--spia-surface);
+}
+
+.spia-job-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.spia-job-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--spia-text-heading);
+}
+
+.spia-progress-track {
+  width: 100%;
+  height: 10px;
+  background: var(--spia-surface-muted);
+  border: 1px solid var(--spia-border);
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.spia-progress-fill {
+  height: 100%;
+  background: var(--spia-primary);
+  border-radius: 999px;
+  transition: width 0.25s ease;
+}
+
+.spia-job-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-size: 12.5px;
+  color: var(--spia-text-secondary);
+}
+
+.spia-job-items {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--spia-border);
+}

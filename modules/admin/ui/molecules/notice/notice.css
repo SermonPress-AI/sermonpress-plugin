@@ -1,0 +1,51 @@
+.spia-notice {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 13px 16px;
+  border-radius: var(--spia-radius-md);
+  border: 1px solid var(--spia-border);
+  font-size: 13.5px;
+  line-height: 1.5;
+  margin-bottom: 18px;
+}
+
+.spia-notice--success {
+  background: var(--spia-success-bg);
+  border-color: rgba(19, 97, 46, 0.22);
+  color: var(--spia-success);
+}
+
+.spia-notice--error {
+  background: var(--spia-danger-bg);
+  border-color: rgba(184, 33, 5, 0.25);
+  color: var(--spia-danger);
+}
+
+.spia-notice--warning {
+  background: var(--spia-warning-bg);
+  border-color: rgba(245, 165, 36, 0.4);
+  color: var(--spia-warning);
+}
+
+.spia-notice--info {
+  background: var(--spia-info-bg);
+  border-color: rgba(17, 89, 175, 0.24);
+  color: var(--spia-info);
+}
+
+.spia-notice-close {
+  background: none;
+  border: none;
+  color: inherit;
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 1;
+  padding: 2px 6px;
+  opacity: 0.7;
+}
+
+.spia-notice-close:hover {
+  opacity: 1;
+}

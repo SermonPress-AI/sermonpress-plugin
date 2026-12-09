@@ -1,0 +1,18 @@
+.spia-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.spia-field-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--spia-text-heading);
+}
+
+.spia-field-help {
+  font-size: 12.5px;
+  color: var(--spia-text-muted);
+  line-height: 1.45;
+  margin: 0;
+}

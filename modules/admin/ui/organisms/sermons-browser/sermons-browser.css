@@ -1,0 +1,236 @@
+.spia-scope-card {
+  padding: 18px 20px;
+  border-radius: var(--spia-radius-md);
+  border: 1px solid var(--spia-border);
+  background: var(--spia-surface-muted);
+  margin-bottom: 18px;
+}
+
+.spia-scope-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.spia-scope-header h3 {
+  font-size: 15px;
+  margin: 0;
+}
+
+.spia-scope-modes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.spia-scope-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: var(--spia-radius-pill);
+  border: 1px solid var(--spia-border-strong);
+  background: var(--spia-surface);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--spia-text-body);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.spia-scope-pill.is-selected {
+  background: var(--spia-primary);
+  border-color: var(--spia-primary);
+  color: #ffffff;
+}
+
+.spia-scope-pill input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.spia-scope-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 12px;
+}
+
+.spia-scope-field {
+  min-width: 165px;
+  flex: 0 1 200px;
+}
+
+.spia-toolbar {
+  display: grid;
+  grid-template-columns: 1.7fr repeat(6, minmax(120px, 1fr));
+  gap: 12px;
+  align-items: end;
+  margin-bottom: 14px;
+}
+
+@media (max-width: 1240px) {
+  .spia-toolbar {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 780px) {
+  .spia-toolbar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.spia-toolbar-secondary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  background: var(--spia-surface-muted);
+  border: 1px solid var(--spia-border);
+  border-radius: var(--spia-radius-md);
+  margin-bottom: 16px;
+}
+
+.spia-checks-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.spia-check-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--spia-text-body);
+  cursor: pointer;
+}
+
+.spia-live-job-banner {
+  padding: 14px 16px;
+  border-radius: var(--spia-radius-md);
+  border: 1px solid rgba(17, 89, 175, 0.25);
+  background: var(--spia-info-bg);
+  margin-bottom: 16px;
+}
+
+.spia-live-job-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+  font-size: 13.5px;
+}
+
+.spia-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--spia-border);
+  border-radius: var(--spia-radius-md);
+}
+
+.spia-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+  background: var(--spia-surface);
+}
+
+.spia-table th {
+  text-align: left;
+  padding: 11px 14px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--spia-text-muted);
+  background: var(--spia-surface-muted);
+  border-bottom: 1px solid var(--spia-border);
+  white-space: nowrap;
+}
+
+.spia-table td {
+  padding: 13px 14px;
+  border-bottom: 1px solid var(--spia-border);
+  vertical-align: top;
+}
+
+.spia-table tr:last-child td {
+  border-bottom: none;
+}
+
+.spia-table tr:hover td {
+  background: rgba(75, 89, 67, 0.025);
+}
+
+.spia-sermon-title {
+  font-weight: 700;
+  color: var(--spia-text-heading);
+  margin-bottom: 3px;
+  display: block;
+}
+
+.spia-sermon-meta {
+  font-size: 12px;
+  color: var(--spia-text-muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.spia-media-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.spia-row-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
+.spia-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--spia-border);
+  font-size: 13px;
+  color: var(--spia-text-secondary);
+}
+
+.spia-pagination-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.spia-future-cron-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 18px;
+  padding: 14px 18px;
+  border-radius: var(--spia-radius-md);
+  background: var(--spia-surface-muted);
+  border: 1px solid var(--spia-border);
+  font-size: 13px;
+}

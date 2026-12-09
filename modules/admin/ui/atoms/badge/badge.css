@@ -1,0 +1,48 @@
+.spia-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 9px;
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1.3;
+  border-radius: var(--spia-radius-pill);
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+
+.spia-badge--neutral {
+  background: var(--spia-surface-muted);
+  color: var(--spia-text-secondary);
+  border-color: var(--spia-border);
+}
+
+.spia-badge--sage {
+  background: var(--spia-primary-tint);
+  color: var(--spia-primary);
+  border-color: rgba(75, 89, 67, 0.22);
+}
+
+.spia-badge--success {
+  background: var(--spia-success-bg);
+  color: var(--spia-success);
+  border-color: rgba(19, 97, 46, 0.2);
+}
+
+.spia-badge--info {
+  background: var(--spia-info-bg);
+  color: var(--spia-info);
+  border-color: rgba(17, 89, 175, 0.2);
+}
+
+.spia-badge--warning {
+  background: var(--spia-warning-bg);
+  color: var(--spia-warning);
+  border-color: rgba(245, 165, 36, 0.35);
+}
+
+.spia-badge--danger {
+  background: var(--spia-danger-bg);
+  color: var(--spia-danger);
+  border-color: rgba(184, 33, 5, 0.22);
+}

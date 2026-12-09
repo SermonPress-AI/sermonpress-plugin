@@ -1,0 +1,89 @@
+.spia-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  background: var(--spia-surface);
+  border: 1px solid var(--spia-border);
+  border-radius: var(--spia-radius-lg);
+  padding: 20px 24px;
+  margin-bottom: 20px;
+  box-shadow: var(--spia-shadow-sm);
+}
+
+.spia-header-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.spia-logo-mark {
+  width: 44px;
+  height: 44px;
+  border-radius: 11px;
+  background: var(--spia-primary);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.spia-header-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--spia-text-heading);
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.spia-header-sub {
+  font-size: 13px;
+  color: var(--spia-text-muted);
+  margin: 3px 0 0;
+}
+
+.spia-header-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.spia-broadcaster-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 12px 6px 8px;
+  border-radius: var(--spia-radius-pill);
+  background: var(--spia-surface-muted);
+  border: 1px solid var(--spia-border);
+}
+
+.spia-broadcaster-avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--spia-primary-tint-strong);
+}
+
+.spia-broadcaster-info {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.spia-broadcaster-name {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--spia-text-heading);
+}
+
+.spia-broadcaster-sub {
+  font-size: 11px;
+  color: var(--spia-text-muted);
+}

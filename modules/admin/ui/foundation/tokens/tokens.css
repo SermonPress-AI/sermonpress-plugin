@@ -1,0 +1,101 @@
+/* SermonPress AI Design Tokens — aligned with https://sermonpress.ai/ */
+.spia-app {
+  --spia-primary: #4b5943;
+  --spia-primary-hover: #3c4835;
+  --spia-primary-soft: #889281;
+  --spia-primary-tint: rgba(75, 89, 67, 0.08);
+  --spia-primary-tint-strong: rgba(75, 89, 67, 0.14);
+
+  --spia-bg: #f6f7f4;
+  --spia-surface: #ffffff;
+  --spia-surface-muted: #fafaf8;
+  --spia-border: #dcddd8;
+  --spia-border-strong: #c5c8c0;
+
+  --spia-text-heading: #222222;
+  --spia-text-body: #3b3b3b;
+  --spia-text-secondary: #515151;
+  --spia-text-muted: #626262;
+
+  --spia-success: #13612e;
+  --spia-success-bg: #eaf4ee;
+  --spia-info: #1159af;
+  --spia-info-bg: #ebf2fb;
+  --spia-danger: #b82105;
+  --spia-danger-bg: #fdeceb;
+  --spia-warning: #9a6200;
+  --spia-warning-accent: #f5a524;
+  --spia-warning-bg: #fef6e6;
+
+  --spia-radius-sm: 6px;
+  --spia-radius-md: 10px;
+  --spia-radius-lg: 14px;
+  --spia-radius-pill: 999px;
+
+  --spia-shadow-sm: 0 1px 2px rgba(34, 34, 34, 0.05);
+  --spia-shadow-md: 0 6px 20px rgba(34, 34, 34, 0.06);
+
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: var(--spia-text-body);
+  background: var(--spia-bg);
+  margin: 0 0 0 -20px;
+  padding: 24px 28px 48px;
+  min-height: calc(100vh - 32px);
+  box-sizing: border-box;
+}
+
+.spia-app *,
+.spia-app *::before,
+.spia-app *::after {
+  box-sizing: border-box;
+}
+
+.spia-app h1,
+.spia-app h2,
+.spia-app h3,
+.spia-app h4 {
+  color: var(--spia-text-heading);
+  margin: 0;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+.spia-app p {
+  color: var(--spia-text-body);
+  line-height: 1.55;
+}
+
+.spia-card {
+  background: var(--spia-surface);
+  border: 1px solid var(--spia-border);
+  border-radius: var(--spia-radius-lg);
+  box-shadow: var(--spia-shadow-sm);
+  padding: 24px;
+}
+
+.spia-card + .spia-card {
+  margin-top: 20px;
+}
+
+.spia-card-title {
+  font-size: 17px;
+  line-height: 1.3;
+  margin-bottom: 6px;
+}
+
+.spia-card-subtitle {
+  font-size: 13.5px;
+  color: var(--spia-text-muted);
+  margin: 0 0 18px;
+}
+
+.spia-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}

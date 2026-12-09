@@ -1,0 +1,36 @@
+.spia-shell {
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+.spia-footer {
+  margin-top: 28px;
+  padding: 16px 20px;
+  background: var(--spia-surface);
+  border: 1px solid var(--spia-border);
+  border-radius: var(--spia-radius-lg);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 13px;
+  color: var(--spia-text-muted);
+}
+
+.spia-footer a {
+  color: var(--spia-primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.spia-footer a:hover {
+  text-decoration: underline;
+}
+
+.spia-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}

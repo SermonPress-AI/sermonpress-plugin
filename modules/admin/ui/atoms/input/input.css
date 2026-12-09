@@ -1,0 +1,28 @@
+.spia-input,
+.spia-select {
+  width: 100%;
+  font-family: inherit;
+  font-size: 13.5px;
+  color: var(--spia-text-heading);
+  background: var(--spia-surface);
+  border: 1px solid var(--spia-border-strong);
+  border-radius: var(--spia-radius-sm);
+  padding: 8px 11px;
+  line-height: 1.4;
+  min-height: 38px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.spia-input:focus,
+.spia-select:focus {
+  outline: none;
+  border-color: var(--spia-primary);
+  box-shadow: 0 0 0 3px var(--spia-primary-tint);
+}
+
+.spia-input:disabled,
+.spia-select:disabled {
+  background: var(--spia-surface-muted);
+  color: var(--spia-text-muted);
+  cursor: not-allowed;
+}

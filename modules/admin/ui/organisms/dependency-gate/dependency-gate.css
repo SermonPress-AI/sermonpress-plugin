@@ -1,0 +1,31 @@
+.spia-dep-gate {
+  border-left: 4px solid var(--spia-danger);
+  background: var(--spia-surface);
+  margin-bottom: 20px;
+}
+
+.spia-dep-gate-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.spia-dep-gate-copy h2 {
+  font-size: 16px;
+  color: var(--spia-danger);
+  margin-bottom: 4px;
+}
+
+.spia-dep-gate-copy p {
+  font-size: 13.5px;
+  margin: 0;
+  max-width: 720px;
+}
+
+.spia-dep-gate-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
